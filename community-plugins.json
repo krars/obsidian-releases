@@ -18450,5 +18450,13 @@
     "author": "William Liang",
     "description": "Retrieve and import research papers.",
     "repo": "willjhliang/obsidian-papers"
-  }
+  },
+  {
+  "id": "swiftstorm-remote-vault",
+  "name": "swiftStorm Remote Vault",
+  "author": "Kravchuk A.S.",
+  "description": "Bidirectional synchronization with remote swiftStorm vault through secure Telegram confirmation",
+  "repo": "krars/obsidian-swiftstorm-remote-vault"
+}
+
 ]
